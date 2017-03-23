@@ -1,0 +1,1 @@
+Look into specific buds after freezing... are they postponing bud burst because of freeze? Once they do initiate bud burst, is the duration of vegetative risk shorter? Can buds re-close if put in freezing conditions immediately after bud burst?
